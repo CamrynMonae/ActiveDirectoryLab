@@ -32,36 +32,87 @@ Lab Implementation
 1. Windows Server Deployment
 
 Deployed the Windows Server virtual machine and configured the environment for Active Directory administration.
+<img width="1440" height="900" alt="Screenshot 2026-08-14 at 12 04 33 PM" src="https://github.com/user-attachments/assets/17e2aa30-45bb-4058-946a-2138bb9143bf" />
+ <img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/07da886f-6fb9-479e-b963-c58c4c602adb" />
+<img width="1884" height="1104" alt="image" src="https://github.com/user-attachments/assets/8c2cbc19-ed9d-4e7c-8d2a-baa76c1736b0" />
+<img width="1522" height="312" alt="image" src="https://github.com/user-attachments/assets/e9e979fb-92aa-4540-9f03-122470ac120c" />
+<img width="1388" height="292" alt="image" src="https://github.com/user-attachments/assets/07ce8e8c-c2c8-4f06-b41f-7323f71dc223" />
+<img width="1416" height="1288" alt="image" src="https://github.com/user-attachments/assets/d1e7ee47-a056-4981-943a-48a5d7e40dba" />
+<img width="1080" height="822" alt="image" src="https://github.com/user-attachments/assets/bbacc38b-d547-49f9-9605-1555c5d0712b" /> 
+
 
 2. Active Directory Domain Services
 
 Installed the AD DS server role and promoted Windows Server to a domain controller.
+<img width="1962" height="568" alt="image" src="https://github.com/user-attachments/assets/3c71f388-c8a8-4822-aa07-e4e1cbc0849d" />
+<img width="1536" height="446" alt="image" src="https://github.com/user-attachments/assets/4d3d4037-0f68-4409-9530-523822af8d24" />
+<img width="1540" height="1012" alt="image" src="https://github.com/user-attachments/assets/44bed834-70c8-4968-b47a-340eb7fe1d1b" />
+<img width="1596" height="1154" alt="image" src="https://github.com/user-attachments/assets/d132a5af-e0b5-4cab-a332-b69af7840ae4" />
+<img width="693" height="477" alt="Screenshot 2026-08-15 at 12 18 52 PM" src="https://github.com/user-attachments/assets/3974f129-a1c2-40af-aed6-3795ac55e192" />
+
 
 3. Domain Configuration
 
 Configured the Active Directory domain:
 
-* Domain name: [Insert your actual domain name]
+* Domain name: [Lab.local]
 * Server hostname: [Insert hostname]
 * Windows Server version: [Insert version]
+
+  <img width="796" height="306" alt="image" src="https://github.com/user-attachments/assets/ab61f51e-73d7-4478-93be-a3f04bd19aa1" />
+  <img width="1816" height="1156" alt="image" src="https://github.com/user-attachments/assets/11fcceb6-8680-41cb-9e83-dae775c7a5b1" />
 
 4. Organizational Unit Management
 
 Created Organizational Units to organize users and simulate an enterprise directory structure.
+<img width="1644" height="1110" alt="image" src="https://github.com/user-attachments/assets/d337cfff-714b-48d1-8120-342708d33390" />
+<img width="1610" height="628" alt="image" src="https://github.com/user-attachments/assets/6817e8b7-4671-410c-be63-d7e28615e3a5" />
 
 5. User & Group Management
 
 Created test user accounts and security groups to practice centralized identity management and access administration.
+
+<img width="1428" height="1036" alt="image" src="https://github.com/user-attachments/assets/4ceb383e-ad8d-4d1f-ab5e-fd726d2c09e4" />
+<img width="1976" height="1076" alt="image" src="https://github.com/user-attachments/assets/b76d0f5e-2b82-43c0-991c-26975225941e" />
+<img width="865" height="574" alt="Screenshot 2026-08-16 at 12 15 39 PM" src="https://github.com/user-attachments/assets/e2f7d362-6cd0-4ebd-8ddc-351a1e6ef7c7" />
+
+<img width="898" height="766" alt="image" src="https://github.com/user-attachments/assets/9eb5f4dc-f672-42e4-a208-811253a1ddc9" />
+<img width="1994" height="1290" alt="image" src="https://github.com/user-attachments/assets/e766682a-0c19-4502-ba90-e8ba89695035" />
+
 
 6. Group Policy Configuration
 
 Configured and explored Group Policy settings for centralized security management.
 
 Document the actual policies implemented, such as password requirements, account restrictions, or workstation policies.
+<img width="2242" height="1142" alt="image" src="https://github.com/user-attachments/assets/7c2d1a67-afa2-447a-b946-39650f1a52f2" />
+
+
+<img width="1004" height="538" alt="image" src="https://github.com/user-attachments/assets/9dfc3ecc-08c0-490c-8dda-f4d26c42bd79" />
+
+<img width="750" height="538" alt="image" src="https://github.com/user-attachments/assets/71b0e79d-2d31-417e-a60f-6ecb571da541" />
+
+<img width="1552" height="602" alt="image" src="https://github.com/user-attachments/assets/80c780d2-0ffb-4794-b44a-3b2676037e71" />
+
+<img width="1566" height="548" alt="image" src="https://github.com/user-attachments/assets/ce73201f-0060-4330-86c5-2ce18d4c74f0" />
+
+<img width="1974" height="522" alt="image" src="https://github.com/user-attachments/assets/77d96e78-e1de-4ed5-b7c7-5fcecc9c364e" />
+
+<img width="2786" height="1378" alt="image" src="https://github.com/user-attachments/assets/9f98aa7a-9269-4f10-b04a-6c0db4bb1606" />
+
 
 7. PowerShell Administration
 
 Used PowerShell to explore administrative automation and Active Directory management.
+<img width="1216" height="506" alt="image" src="https://github.com/user-attachments/assets/2b8cd5dd-26ee-44ad-be40-92c6c8d5d6c4" />
+<img width="882" height="578" alt="image" src="https://github.com/user-attachments/assets/f266caa7-16cc-4c84-ac23-3b30cb40b8fd" />
+<img width="1350" height="884" alt="image" src="https://github.com/user-attachments/assets/dc55933f-1045-4cf0-99ef-46ed29e240b7" />
+
+<img width="1480" height="1018" alt="image" src="https://github.com/user-attachments/assets/cf0d9b3b-f050-40b2-8038-e52a07e8e426" />
+<img width="1384" height="894" alt="image" src="https://github.com/user-attachments/assets/2226e0c9-ffec-44aa-afa5-0bd0e849c70a" />
+
+<img width="1078" height="524" alt="image" src="https://github.com/user-attachments/assets/1267288f-ff75-4463-9820-8a644ad85e0a" />
+
 
 Add your actual scripts to the repository’s scripts/ directory.
 
