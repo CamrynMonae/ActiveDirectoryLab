@@ -37,7 +37,7 @@ Deployed a Windows Server virtual machine in Microsoft Azure and configured the 
 
 <br />
 <br />
-Configured VM sizing and administrative access credentials <br/>
+Configured Virtual machine sizing and administrative access for the Windows Server environment.
 <img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/07da886f-6fb9-479e-b963-c58c4c602adb" />
 
 <br />
@@ -50,9 +50,8 @@ Established remote connectivity to the virtual machine using Remote Desktop Prot
 
 2. Active Directory Domain Services
 
-Installed the AD DS server role and promoted Windows Server to a domain controller.
 <br />
-Installed the Active Directory Domain Services (AD DS) role through Server Manger to prepare Windows Server for domain controller deployment
+Installed the Active Directory Domain Services (AD DS) role through Server Manager to prepare Windows Server for domain controller deployment
 <img width="1962" height="568" alt="image" src="https://github.com/user-attachments/assets/3c71f388-c8a8-4822-aa07-e4e1cbc0849d" />
 
 </p>
@@ -60,10 +59,6 @@ Installed the Active Directory Domain Services (AD DS) role through Server Mange
 <br />
 Selected the AD DS server role and installed the required management tools and features
 <img width="1536" height="446" alt="image" src="https://github.com/user-attachments/assets/4d3d4037-0f68-4409-9530-523822af8d24" />
-
-<br />
-<br />
-Opened Windows PowerShell ISE with administrative privileges to install Group Policy Management  Console (GPMC)
 
 <br />
 <br />
@@ -88,8 +83,7 @@ Promoted the Windows Server instance to a domain controller by creating a new Ac
 
 4. Organizational Unit Management
 
-
-Created Organizational Units (OUs) using Active Directory Users and Computers (ADUC) to organize domain objects and establish a structured directory hierarchy. Also, automated OU creation using PowerShell.
+Created Organizational Units (OUs) through Active Directory Users and Computers (ADUC) to organize domain objects and establish a structured directory hierarchy. Also automated OU creation using PowerShell to streamline directory administration
 <img width="1644" height="1110" alt="image" src="https://github.com/user-attachments/assets/d337cfff-714b-48d1-8120-342708d33390" />
 <br />
 <br />
@@ -117,13 +111,14 @@ Used PowerShell to automate security group creation and streamline directory adm
 <br />
 <br />
 
+Provisioned a test user account through Active Directory Users and Computers to practice manual account creation.
 
 <img width="865" height="574" alt="Screenshot 2026-08-16 at 12 15 39 PM" src="https://github.com/user-attachments/assets/e2f7d362-6cd0-4ebd-8ddc-351a1e6ef7c7" />
 
 <img width="898" height="766" alt="image" src="https://github.com/user-attachments/assets/9eb5f4dc-f672-42e4-a208-811253a1ddc9" />
 <br />
 <br />
-Automated the creation of four test user accounts using PowerShell, configuring user attributes, account names, user principal names (UPNs), and departmental group memberships.
+Automated the provisioning of four departmental test user accounts using PowerShell, configuring user attributes, UPNs, and group memberships.
 
 <img width="1994" height="1290" alt="image" src="https://github.com/user-attachments/assets/e766682a-0c19-4502-ba90-e8ba89695035" />
 
@@ -138,20 +133,18 @@ Accessed Group Policy Management Console (GPMC) to create and configure Group Po
 Created and linked a Group Policy Object (GPO) to the IT Organizational Unit to configure centralized security settings.
 <img width="1004" height="538" alt="image" src="https://github.com/user-attachments/assets/9dfc3ecc-08c0-490c-8dda-f4d26c42bd79" />
 
-Created and linked a GPO to the appropriate organizational Unit 
-<img width="750" height="538" alt="image" src="https://github.com/user-attachments/assets/71b0e79d-2d31-417e-a60f-6ecb571da541" />
 
-Configured password policy setting to establish password complexity and minimum-length requirements.
+Configured Group Policy settings to practice centralized security administration and endpoint restrictions.
 
 <img width="1552" height="602" alt="image" src="https://github.com/user-attachments/assets/80c780d2-0ffb-4794-b44a-3b2676037e71" />
 
-Enabled password complexity requirements through Group Policy to strengthen account security.
+**Password Security:** Configured password length and complexity settings to strengthen account security. 
 <img width="1566" height="548" alt="image" src="https://github.com/user-attachments/assets/ce73201f-0060-4330-86c5-2ce18d4c74f0" />
 
-Configured an interactive logon inactivity limit of 900 seconds (15 minutes).
+**Interactive Logon:** Configured a machine inactivity limit of 900 seconds (15 minutes).
 <img width="1974" height="522" alt="image" src="https://github.com/user-attachments/assets/77d96e78-e1de-4ed5-b7c7-5fcecc9c364e" />
 
-Configured removable storage restrictions to deny access to removable storage devices.
+**Removable Storage:** Configured restrictions to deny access to removable storage devices.
 <img width="2786" height="1378" alt="image" src="https://github.com/user-attachments/assets/9f98aa7a-9269-4f10-b04a-6c0db4bb1606" />
 
 
@@ -172,30 +165,35 @@ Used Windows PowerShell and the Active Directory module to perform administrativ
 
 The following PowerShell commands were used to perform common Active Directory administration tasks and manage user accounts.
 
+The following commands were used to perform common Active Directory administration tasks.
+
 | PowerShell Command | Purpose / What It Demonstrates |
 |---|---|
-| `Get-ADUser` | Retrieves Active Directory user account information. |
+| `Get-ADUser -Identity username` | Retrieves information for a specific Active Directory user. |
 | `New-ADUser` | Creates new Active Directory user accounts. |
-| `Set-ADAccountPassword` | Resets user account passwords. |
-| `Unlock-ADAccount` | Unlocks locked user accounts. |
-| `Disable-ADAccount` | Disables user accounts. |
+| `Set-ADAccountPassword` | Resets an existing user account password. |
+| `Unlock-ADAccount -Identity username` | Unlocks a locked user account. |
+| `Disable-ADAccount -Identity username` | Disables a user account. |
 | `Get-ADUser -Filter *` | Retrieves user accounts for administrative review. |
 
 
-Reset Passwords: Open Active Directory, click on the HR file, and right click on user( Carol) and reset password and unlock account.
+
+Demonstrated manual user account maintenance by resetting passwords and unlocking locked accounts through Active Directory Users and Computers."
 <img width="1216" height="506" alt="image" src="https://github.com/user-attachments/assets/2b8cd5dd-26ee-44ad-be40-92c6c8d5d6c4" />
-<img width="882" height="578" alt="image" src="https://github.com/user-attachments/assets/f266caa7-16cc-4c84-ac23-3b30cb40b8fd" />
+
+
+
+(Automated common account management operations using PowerShell, including password resets, account unlocking, and account deactivation.
+
 <img width="1350" height="884" alt="image" src="https://github.com/user-attachments/assets/dc55933f-1045-4cf0-99ef-46ed29e240b7" />
-
-
-(Scripted) Unlock account / rest password / Disable user: Inserter the scripts in powershell
 <img width="1480" height="1018" alt="image" src="https://github.com/user-attachments/assets/cf0d9b3b-f050-40b2-8038-e52a07e8e426" />
 <img width="1384" height="894" alt="image" src="https://github.com/user-attachments/assets/2226e0c9-ffec-44aa-afa5-0bd0e849c70a" />
 
-Manually Disable user account: Right click user account and select disable. 
+
+Demonstrated manual account deactivation through Active Directory Users and Computers to simulate employee offboarding.
 <img width="1078" height="524" alt="image" src="https://github.com/user-attachments/assets/1267288f-ff75-4463-9820-8a644ad85e0a" />
 
-Auditing and reporting script to check to see who has been inactive
+Developed and executed a PowerShell reporting script to identify inactive Active Directory user accounts for administrative review.
 <img width="2030" height="1370" alt="image" src="https://github.com/user-attachments/assets/bb7063a4-95ec-4531-8fbc-51928cbcbd9f" />
 
 
